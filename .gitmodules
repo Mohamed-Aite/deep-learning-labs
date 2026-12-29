@@ -1,0 +1,9 @@
+[submodule "lab1-mlp"]
+	path = lab1-mlp
+	url = https://github.com/Mohamed-Aite/Lab1_DL.git
+[submodule "lab2-computer-vision"]
+	path = lab2-computer-vision
+	url = https://github.com/Mohamed-Aite/Lab2_DL.git
+[submodule "lab3-nlp"]
+	path = lab3-nlp
+	url = https://github.com/Mohamed-Aite/deep-learning-lab3.git
